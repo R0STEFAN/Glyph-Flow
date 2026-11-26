@@ -1,0 +1,7 @@
+build/
+bin/
+vendor/
+keystore/
+*.keystore
+*.jks
+*.apk

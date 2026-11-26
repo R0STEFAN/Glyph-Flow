@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name" translatable="false">GlyphFlow</string>
+  <string name="toy_name" translatable="false">GlyphFlow</string>
+  <string name="toy_summary">AOD weather clock, Screen-ON animations, and triggers</string>
+  <string name="accessibility_label" translatable="false">GlyphFlow Payment Screen Detector</string>
+  <string name="accessibility_desc">Detects Google Wallet / Google Pay payment confirmation on screen to trigger your chosen animation on Glyph Matrix.</string>
+  <string name="notif_listener_label" translatable="false">GlyphFlow Notification Triggers</string>
+  <string name="tab_matrix">Matrix</string>
+  <string name="tab_gallery">Gallery</string>
+  <string name="tab_triggers">Triggers</string>
+  <string name="active_scenarios">Active scenarios</string>
+  <string name="scenario_screen_on">Screen ON</string>
+  <string name="scenario_payment">Payment</string>
+  <string name="scenario_apps">App notifications</string>
+  <string name="apps_active_count">%1$d active</string>
+  <string name="city">City</string>
+  <string name="search">Search</string>
+  <string name="searching">Searching…</string>
+  <string name="not_found">City not found</string>
+  <string name="offline">No connection, try again</string>
+  <string name="refresh">Refresh weather</string>
+  <string name="language">Language</string>
+  <string name="lang_uk" translatable="false">UK</string>
+  <string name="lang_es" translatable="false">ES</string>
+  <string name="lang_en" translatable="false">EN</string>
+  <string name="lang_zh" translatable="false">中文</string>
+  <string name="on_top">Layout</string>
+  <string name="layout_ring">Ring</string>
+  <string name="time">Time</string>
+  <string name="unit">Temperature</string>
+  <string name="celsius">°C</string>
+  <string name="fahrenheit">°F</string>
+  <string name="clock">Time format</string>
+  <string name="clock_auto">Auto</string>
+  <string name="clock_24">24 h</string>
+  <string name="clock_12">12 h</string>
+  <string name="refresh_every">Weather update</string>
+  <string name="minutes_15">15 min</string>
+  <string name="minutes_30">30 min</string>
+  <string name="hour_1">1 h</string>
+  <string name="battery_style">Battery style</string>
+  <string name="zigzag">Zigzag</string>
+  <string name="dots">Dots</string>
+  <string name="show_time">Show the time</string>
+  <string name="show_weather">Weather</string>
+  <string name="show_battery">Battery</string>
+  <string name="show_rain">Rain alert</string>
+  <string name="rain_short">Rain</string>
+  <string name="night">Dim at night</string>
+  <string name="night_short">Night</string>
+  <string name="night_hours">Night hours</string>
+  <string name="pocket">Turn off in pocket</string>
+  <string name="pocket_short">Pocket</string>
+  <string name="show_temperature">Show the temperature</string>
+  <string name="temperature_short">Temp.</string>
+  <string name="animation">Play animation while screen is on</string>
+  <string name="animation_short">Screen-ON</string>
+  <string name="brightness">Brightness</string>
+  <string name="activate">Add to Glyph Toys</string>
+  <string name="no_toys">Open Settings › Glyph Interface › Glyph Toys</string>
+  <string name="long_press">Hold Glyph Button: high/low temp • Screen ON: selected animation</string>
+  <string name="credit">Based on GlyphCast • Weather by Open-Meteo</string>
+  <string name="updated">Updated %1$s</string>
+  <string name="weather_icons">Weather icons</string>
+  <string name="preview_icons">Preview icons</string>
+  <string name="cloudy_moon">%1$s with clouds</string>
+  <string name="showers_moon">%1$s with showers</string>
+  <string name="gallery_title">Animation Gallery</string>
+  <string name="gallery_hint">Tap any card to assign it to Screen-ON, Payment, or an app notification.</string>
+  <string name="import_json">+ Import .json</string>
+  <string name="import_ok">Imported: %1$s</string>
+  <string name="import_fail">Invalid Glyph Museum JSON</string>
+  <string name="weather_mode_title">AOD Weather (Animated)</string>
+  <string name="active_badge">Screen-ON</string>
+  <string name="payment_badge">Payment</string>
+  <string name="apps_badge_count">%1$d app(s)</string>
+  <string name="builtin_badge">Built-in</string>
+  <string name="imported_badge">Imported</string>
+  <string name="frames_count">%1$d frames</string>
+  <string name="delete">Delete</string>
+  <string name="action_set_screen_on">Set for Screen-ON</string>
+  <string name="action_set_payment">Set for Payment</string>
+  <string name="action_assign_app">Assign to app notification…</string>
+  <string name="action_test_matrix">Test on Matrix (4s)</string>
+  <string name="action_delete">Delete from gallery</string>
+  <string name="payment_title">Payment Trigger</string>
+  <string name="payment_desc">Detects Google Wallet confirmation on screen and bank/Wallet notifications.</string>
+  <string name="tap_to_change">Tap to change animation</string>
+  <string name="duration_label">Duration: %1$ds</string>
+  <string name="tap_activity_trigger">Trigger on Google Pay TapActivity</string>
+  <string name="app_triggers_title">App Notification Triggers</string>
+  <string name="app_triggers_desc">Selected apps interrupt AOD or Screen-ON with their assigned animation.</string>
+  <string name="add_app">+ Add app</string>
+  <string name="no_app_rules">No apps added yet. Tap + Add app to select installed apps.</string>
+  <string name="pick_app_title">Select app</string>
+  <string name="search_apps_hint">Search apps…</string>
+  <string name="pick_anim_title">Select animation</string>
+  <string name="perm_title">System Permissions</string>
+  <string name="perm_accessibility">Screen detector (Accessibility)</string>
+  <string name="perm_notifications">Notification listener</string>
+  <string name="perm_on">ON</string>
+  <string name="perm_off">Enable</string>
+  <string name="test_payment">Test</string>
+  <string name="payment_logs">Recent events</string>
+  <string name="no_logs">No events captured yet.</string>
+  <string name="clear_logs">Clear</string>
+  <string name="preview_aod">Preview: AOD</string>
+  <string name="preview_screen_on">Preview: Screen-ON</string>
+  <string name="preview_payment">Preview: Payment</string>
+  <string name="loading_apps">Loading installed apps…</string>
+  <string-array name="icon_names">
+    <item>Clear</item>
+    <item>Partly cloudy</item>
+    <item>Cloudy</item>
+    <item>Fog</item>
+    <item>Rain</item>
+    <item>Snow</item>
+    <item>Storm</item>
+    <item>Showers</item>
+    <item>Hail</item>
+    <item>Sleet</item>
+    <item>Solar eclipse</item>
+    <item>Lunar eclipse</item>
+    <item>New moon</item>
+    <item>Waxing crescent</item>
+    <item>First quarter</item>
+    <item>Waxing gibbous</item>
+    <item>Full moon</item>
+    <item>Waning gibbous</item>
+    <item>Last quarter</item>
+    <item>Waning crescent</item>
+  </string-array>
+</resources>

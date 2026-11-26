@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="toy_summary">La hora con el tiempo, la temperatura y la batería</string>
+  <string name="city">Ciudad</string>
+  <string name="search">Buscar</string>
+  <string name="searching">Buscando…</string>
+  <string name="not_found">No encuentro esa ciudad</string>
+  <string name="offline">Sin conexión, prueba otra vez</string>
+  <string name="refresh">Actualizar el tiempo</string>
+  <string name="language">Idioma</string>
+  <string name="on_top">Arriba</string>
+  <string name="time">Hora</string>
+  <string name="unit">Temperatura</string>
+  <string name="celsius">°C</string>
+  <string name="fahrenheit">°F</string>
+  <string name="clock">Formato de hora</string>
+  <string name="clock_auto">Auto</string>
+  <string name="clock_24">24 h</string>
+  <string name="clock_12">12 h</string>
+  <string name="refresh_every">Actualizar el tiempo</string>
+  <string name="minutes_15">15 min</string>
+  <string name="minutes_30">30 min</string>
+  <string name="hour_1">1 h</string>
+  <string name="battery_style">Estilo de batería</string>
+  <string name="zigzag">Zigzag</string>
+  <string name="dots">Puntos</string>
+  <string name="show_time">Mostrar la hora</string>
+  <string name="show_weather">Tiempo</string>
+  <string name="show_battery">Batería</string>
+  <string name="show_rain">Aviso de lluvia</string>
+  <string name="rain_short">Lluvia</string>
+  <string name="night">Atenuar de noche</string>
+  <string name="night_short">Noche</string>
+  <string name="night_hours">Horario nocturno</string>
+  <string name="pocket">Apagar en el bolsillo</string>
+  <string name="pocket_short">Bolsillo</string>
+  <string name="show_temperature">Mostrar la temperatura</string>
+  <string name="temperature_short">Temp.</string>
+  <string name="animation">Animar el tiempo con la pantalla encendida</string>
+  <string name="animation_short">Animación</string>
+  <string name="brightness">Brillo</string>
+  <string name="activate">Añadir a Glyph Toys</string>
+  <string name="no_toys">Abre Ajustes › Interfaz Glyph › Glyph Toys</string>
+  <string name="long_press">Mantén pulsado el botón Glyph: máxima y mínima de hoy</string>
+  <string name="credit">Datos del tiempo: Open-Meteo</string>
+  <string name="updated">Actualizado %1$s</string>
+  <string name="weather_icons">Iconos del tiempo</string>
+  <string name="preview_icons">Ver iconos</string>
+  <string name="cloudy_moon">%1$s con nubes</string>
+  <string name="showers_moon">%1$s con chubascos</string>
+  <string-array name="icon_names">
+    <item>Despejado</item>
+    <item>Algo nuboso</item>
+    <item>Nublado</item>
+    <item>Niebla</item>
+    <item>Lluvia</item>
+    <item>Nieve</item>
+    <item>Tormenta</item>
+    <item>Chubascos</item>
+    <item>Granizo</item>
+    <item>Aguanieve</item>
+    <item>Eclipse solar</item>
+    <item>Eclipse lunar</item>
+    <item>Luna nueva</item>
+    <item>Luna creciente</item>
+    <item>Cuarto creciente</item>
+    <item>Gibosa creciente</item>
+    <item>Luna llena</item>
+    <item>Gibosa menguante</item>
+    <item>Cuarto menguante</item>
+    <item>Luna menguante</item>
+  </string-array>
+</resources>
